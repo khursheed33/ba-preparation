@@ -12,7 +12,7 @@ Teaching companies (ShopEase, NovaBank, MediCare+, ApexCare, Nimbus Digital, and
 
 ## How to use this repo
 
-1. Follow folders **in number order** (`01` → `18`). Sequence matters.
+1. Follow folders **in number order** (`01` → `18`). Sequence matters. Folder [`19-BA-AI-Preparation`](19-BA-AI-Preparation) is the **8-week AI BA job sprint** on top of that syllabus — start at [`00-how-to-use-this-pack.md`](19-BA-AI-Preparation/00-how-to-use-this-pack.md).
 2. Inside a folder, read files in number order. Folder `01` starts at [`00-ba-and-business-abbreviations.md`](01-BA-Role-Business-Fundamentals/00-ba-and-business-abbreviations.md) — **BRD, FRD, SRS, SOW, RTM, UAT** and the rest **before** any use case.
 3. For healthcare client depth, start at [18-Health-Domain-Research/00-how-to-use-this-pack.md](18-Health-Domain-Research/00-how-to-use-this-pack.md) and **pass the gate** before problems or solution use cases. That pack’s abbreviation file is **clinical / HIS language**, not the BA dictionary.
 4. Case studies are **practice packs**. Label metrics illustrative. Do not claim you delivered them at a named hospital or bank.
@@ -41,6 +41,7 @@ Teaching companies (ShopEase, NovaBank, MediCare+, ApexCare, Nimbus Digital, and
 | [16-Resume-LinkedIn](16-Resume-LinkedIn) | Resume, ATS, LinkedIn, search |
 | [17-BA-Interview-Preparation](17-BA-Interview-Preparation) | Fundamentals, technical, scenarios, cases |
 | [18-Health-Domain-Research](18-Health-Domain-Research) | Healthcare + services-firm + Gen AI pack (gated sequence) |
+| [19-BA-AI-Preparation](19-BA-AI-Preparation) | 8-week AI BA job sprint: use cases, projects, interviews, applications |
 
 ---
 

@@ -2,7 +2,7 @@
 
 The roadmap below is intentionally **topic-focused rather than lesson-focused**. She can use it as a syllabus/research map and independently learn each topic. I’ve also included some areas that are commonly expected in current BA roles, such as SQL, Excel, process modeling, Agile, Jira/Confluence, BI, UAT, and AI literacy. ([Scaler][1])
 
-**Competency map** (job-ad language) → **study sequence** (folders `01`–`18`). Do not renumber folders to match the 13 competencies; sequence is the syllabus.
+**Competency map** (job-ad language) → **study sequence** (folders `01`–`18`). Do not renumber folders to match the 13 competencies; sequence is the syllabus. Folder `19` is the **AI BA hiring sprint** mapped to [BA_AI_Roadmap.md](BA_AI_Roadmap.md) — not a substitute for `01`–`18`.
 
 | Competency | Primary folders |
 |---|---|
@@ -20,7 +20,7 @@ The roadmap below is intentionally **topic-focused rather than lesson-focused**.
 | 12. Soft skills | `01` (communication, facilitation), `02` (negotiation) |
 | 13. Business & financial acumen | `12` (business case, org, change), CBA in `12` |
 
-Extra preparation (not in the 13): AI `14`, portfolio `15`, resume `16`, interviews `17`, healthcare pack `18`.
+Extra preparation (not in the 13): AI literacy `14`, portfolio `15`, resume `16`, interviews `17`, healthcare pack `18`, **AI BA job sprint `19`**.
 
 ---
 
